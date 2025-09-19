@@ -1,0 +1,143 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+body{
+    background: #f3e5d8;
+}
+.container{
+    width: 60%;
+    margin: auto;
+    padding: 20px;
+    background: white;
+    border-radius: 20px;
+}
+.box{
+    border-radius: 10px;
+    padding: 20px;
+} 
+.image img {
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+}
+.heading h1{
+    color: #353432;
+}
+.heading p{
+    color: #686663;
+    margin-top: 20px;
+    margin-bottom: 40px;
+}
+.prep{
+    background-color: #fff7fd;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+.main{
+    padding: 20px;
+    padding-bottom: 0px;
+    padding-top: 20px;
+}
+.prep h3{
+    color: #662c44;
+
+}
+.ul-box1{
+    padding: 10px 20px;;
+    margin-top: 10px;
+    margin-left: 10px;
+    margin-bottom: 30px;
+}
+.ul-box1 ul li{
+   
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: #716865;
+} 
+.ul-box1 ul li::marker{
+    color: #662c44;
+}
+.ul-box1 ul li span{
+    color: #46413f;
+    margin-left: 10px;
+}
+.ingredients h2{
+    color: #7e4430;
+  
+}
+.ul-box2{
+    margin: 20px;
+    
+}
+
+.ul-box2 ul li{
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: #6c6562;
+ 
+}
+.ul-box2 ul li span{
+    margin-left: 10px;
+}
+.ul-box2 ul li::marker{
+    color: #7e4430;
+}
+.instructions{
+    border-top: 1.5px solid #e9e5e3;
+    border-bottom: 1.5px solid #e9e5e3;
+}
+.instructions h2{
+    color: #7e4430;
+    margin-top: 40px;
+}
+.ol-box{
+    margin: 20px;
+    margin-left: 40px;
+}
+.ol-box p{
+    margin-left: 10px;
+}
+.ol-box ol li{
+    margin-bottom: 15px;
+    font-size: 16px;
+    color: #6c6562;
+}
+.ol-box ol li::marker{
+    color: #7e4430;
+}
+.ol-box ol li span{
+    color: #393534;
+}
+.nutrition{
+    padding: 10px;
+    margin-top: 20px;
+}
+.nutrition h2{
+    color: #7e4430;
+    margin-bottom: 20px;
+}
+.nutrition p{
+    color: #6c6562;
+    margin-bottom: 20px;
+}
+.block{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+.block div .item-1 ,.item-2 ,.item-3 ,.item-4{
+    padding: 10px;
+}
+.block div .item-1 ,.item-2 ,.item-3 {
+     border-bottom: solid 1px #d3d0cf;
+
+}
+
+.left-side div{
+    color: #6c6562; 
+}
+.right-side div{
+    color: #7e4430;
+}
